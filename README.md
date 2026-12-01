@@ -37,3 +37,8 @@ A fresh copy prints `0/4 passed` with a hint per exercise. That is the expected 
 ## Why it is written this way
 
 The comments explain what the machine is doing, not just what the syntax means. A dict is a drawer with labeled slots. A function is a named machine, inputs in, one output out. That framing came before any framework, on purpose, because framework syntax is hard to read while the underlying data shapes are still fuzzy.
+
+
+## Overview
+
+Clean, structured implementation and documentation.
